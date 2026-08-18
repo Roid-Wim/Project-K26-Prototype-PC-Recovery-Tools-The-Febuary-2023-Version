@@ -17,5 +17,8 @@ The project has since evolved into **Windows PC Recovery Tools Revival Project K
 
 📜 **Legacy Build — Original PRT**
 🧑‍💻 Created when the developer was #@ years Old (Iam a teen)
+
+THE PROJECT K26 Download : https://github.com/Roid-Wim/PC-Recovery-Tools-Revival-Project-K26-
+
 🍋🫐 YellowBerry Studio
 
